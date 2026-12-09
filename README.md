@@ -4,7 +4,7 @@
 
 I’ve worked on multi-site rollouts, ordering and POS integrations, and reporting for restaurant and customer support teams. My work starts with the decision a team needs to make. From there, I map the workflow, agree how to measure it, and write checks the team can use to accept the result.
 
-[![Manchester sales rose from £45,787 in January to £55,528 in December in a synthetic 2025 case study.](./restaurant-sales-preview.png)](https://github.com/HimanshuRag/franks-power-bi-portfolio)
+![An analyst’s desk with a dashboard, a process sketch and printed charts](./analyst-workspace.png)
 
 ## Selected case studies
 

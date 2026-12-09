@@ -4,6 +4,8 @@ The regional operations team needs to review two branches in one meeting. Branch
 
 [Open the Power BI report and source workbook](https://github.com/HimanshuRag/franks-power-bi-portfolio)
 
+![Manchester sales rose from £45,787 in January to £55,528 in December in the synthetic 2025 data.](./restaurant-sales-preview.png)
+
 ## Who needs to make a decision?
 
 | Stakeholder | Decision | Reporting requirement |
